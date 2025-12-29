@@ -1,0 +1,348 @@
+
+/* Aurora Utilities */
+
+
+    /* Display Classes */
+
+.display-none {
+    display: none !important;
+}
+
+.display-block {
+    display: block !important;
+}
+
+.display-inline {
+    display: inline !important;
+}
+
+.display-flex {
+    display: flex !important;
+}
+
+.display-grid {
+    display: grid !important;
+}
+
+
+    /* Flex Utilities */
+
+.align-start {
+    align-items: flex-start !important;
+}
+
+.align-center {
+    align-items: center !important;
+}
+
+.align-end {
+    align-items: flex-end !important;
+}
+
+.justify-start {
+    justify-content: flex-start !important;
+}
+
+.justify-center {
+    justify-content: center !important;
+}
+
+.justify-around {
+    justify-content: space-around !important;
+}
+
+.justify-between {
+    justify-content: space-between !important;
+}
+
+.justify-evenly {
+    justify-content: space-evenly !important;
+}
+
+.justify-end {
+    justify-content: flex-end !important;
+}
+
+
+    /* Background Classes */
+
+.background-transparent {
+    background-color: transparent !important;
+}
+
+.background-light {
+    background-color: var(--aurora-color-light) !important;
+}
+
+.background-dark {
+    background-color: var(--aurora-color-dark) !important;
+}
+
+.background-primary {
+    background-color: var(--aurora-color-primary) !important;
+}
+
+.background-secondary {
+    background-color: var(--aurora-color-secondary) !important;
+}
+
+.background-success {
+    background-color: var(--aurora-color-success) !important;
+}
+
+.background-warning {
+    background-color: var(--aurora-color-warning) !important;
+}
+
+.background-danger {
+    background-color: var(--aurora-color-danger) !important;
+}
+
+.background-info {
+    background-color: var(--aurora-color-info) !important;
+}
+
+.background-surface-1 {
+    background-color: var(--aurora-background-surface-1) !important;
+}
+
+.background-surface-2 {
+    background-color: var(--aurora-background-surface-2) !important;
+}
+
+.background-surface-3 {
+    background-color: var(--aurora-background-surface-3) !important;
+}
+
+.background-surface-4 {
+    background-color: var(--aurora-background-surface-4) !important;
+}
+
+.background-surface-5 {
+    background-color: var(--aurora-background-surface-5) !important;
+}
+
+.background-surface-6 {
+    background-color: var(--aurora-background-surface-6) !important;
+}
+
+.background-surface-7 {
+    background-color: var(--aurora-background-surface-7) !important;
+}
+
+
+    /* Border Classes */
+
+.aurora-border {
+    border: 1px solid var(--aurora-border-color-default) !important;
+}
+
+.border-none {
+    border: 0 !important;
+}
+
+.border-high {
+    border-top: 1px solid var(--aurora-border-color-default) !important;
+}
+
+.border-low {
+    border-bottom: 1px solid var(--aurora-border-color-default) !important;
+}
+
+.border-left {
+    border-left: 1px solid var(--aurora-border-color-default) !important;
+}
+
+.border-right {
+    border-right: 1px solid var(--aurora-border-color-default) !important;
+}
+
+.aurora-border-primary {
+    border-color: var(--aurora-color-primary) !important;
+}
+
+.aurora-border-secondary {
+    border-color: var(--aurora-color-secondary) !important;
+}
+
+.aurora-border-info {
+    border-color: var(--aurora-color-info) !important;
+}
+
+.aurora-border-success {
+    border-color: var(--aurora-color-success) !important;
+}
+
+.aurora-border-warning {
+    border-color: var(--aurora-color-warning) !important;
+}
+
+.aurora-border-danger {
+    border-color: var(--aurora-color-danger) !important;
+}
+
+
+    /* Font Classes */
+
+.font-size-default {
+    font-size: var(--aurora-font-size-default) !important;
+}
+
+.font-size-1 {
+    font-size: var(--aurora-font-size-1) !important;
+}
+
+.font-size-2 {
+    font-size: var(--aurora-font-size-2) !important;
+}
+
+.font-size-3 {
+    font-size: var(--aurora-font-size-3) !important;
+}
+
+.font-size-4 {
+    font-size: var(--aurora-font-size-4) !important;
+}
+
+.font-size-5 {
+    font-size: var(--aurora-font-size-5) !important;
+}
+
+.font-italic {
+    font-style: italic !important;
+}
+
+.font-light {
+    font-weight: 300 !important;
+}
+
+.font-normal {
+    font-weight: 400 !important;
+}
+
+.font-medium {
+    font-weight: 500 !important;
+}
+
+.font-semibold {
+    font-weight: 600 !important;
+}
+
+.font-bold {
+    font-weight: 700 !important;
+}
+
+
+    /* Text Classes */
+
+.aurora-text-light {
+    color: var(--aurora-color-light) !important;
+}
+
+.aurora-text-dark {
+    color: var(--aurora-color-dark) !important;
+}
+
+.aurora-text-primary {
+    color: var(--aurora-color-primary) !important;
+}
+
+.aurora-text-secondary {
+    color: var(--aurora-color-secondary) !important;
+}
+
+.aurora-text-muted {
+    color: var(--aurora-color-muted) !important;
+}
+
+.aurora-text-info {
+    color: var(--aurora-color-info) !important;
+}
+
+.aurora-text-success {
+    color: var(--aurora-color-success) !important;
+}
+
+.aurora-text-warning {
+    color: var(--aurora-color-warning) !important;
+}
+
+.aurora-text-danger {
+    color: var(--aurora-color-danger) !important;
+}
+
+.text-color-1 {
+    color: var(--aurora-text-color-1) !important;
+}
+
+
+.text-color-2 {
+    color: var(--aurora-text-color-2) !important;
+}
+
+
+.text-color-3 {
+    color: var(--aurora-text-color-3) !important;
+}
+
+.text-small {
+    font-size: var(--aurora-font-size-2) !important;
+}
+
+    /* Dimension Classes */
+
+.width-full {
+    width: 100% !important;
+}
+
+.width-75 {
+    width: 75% !important;
+}
+
+.width-50 {
+    width: 50% !important;
+}
+
+.width-25 {
+    width: 25% !important;
+}
+
+.width-fit {
+    width: fit-content !important;
+}
+
+.height-full {
+    height: 100% !important;
+}
+
+.height-80 {
+    height: 80px !important;
+}
+
+.height-64 {
+    height: 64px !important;
+}
+
+.height-32 {
+    height: 32px !important;
+}
+
+.height-16 {
+    height: 16px !important;
+}
+
+.height-8 {
+    height: 8px !important;
+}
+
+.height-4 {
+    height: 4px !important;
+}
+
+.height-2 {
+    height: 2px !important;
+}
+
+.height-fit {
+    height: fit-content !important;
+}

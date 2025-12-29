@@ -1,0 +1,117 @@
+
+
+/* Aurora Platform */
+
+
+/* Force elements to occupy 100% of the browser screen width and height */
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+}
+
+
+/* Remove default margins from many elements. The body is a common candidate, but many others also have margins you may not want. */
+
+html,
+body,
+h1, h2, h3, h4, h5, h6,
+p,
+ul, ol,
+form,
+figure,
+blockquote,
+dl, dd {
+  font-size: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* Set a more manageable base line-height on the root element. This helps with readability and vertical spacing of the text. */
+
+html {
+  line-height: 1.5;
+}
+
+
+/* Improve the default behavior of media elements. Makes images and other media elements not exceed the width of their container. */
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block; /* Remove extra space below inline images */
+  max-width: 100%;
+}
+
+
+/* Make classless anchor links behave more predictably. By removing the default underline and inheriting the text color. */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+
+/* Remove default list styles for lists. You can selectively add them back where you need them. */
+
+ul,
+ol {
+  padding: 0; /* Remove o padding-left padrão */
+  list-style: none;
+}
+
+
+/* Inherit fonts for inputs and buttons for consistency. By default, they can use different system fonts than the rest of the page. */
+
+input,
+button,
+textarea,
+select {
+  font: inherit; /* Makes them inherit the font-family, font-size, etc., of the parent element */
+}
+
+
+/* Remove browser autofill input styles */
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+textarea:-webkit-autofill:hover,
+textarea:-webkit-autofill:focus,
+select:-webkit-autofill,
+select:-webkit-autofill:hover,
+select:-webkit-autofill:focus {
+    box-shadow: 0 0 0px 1000px transparent inset !important; /* Input Background-Color */
+    -webkit-text-fill-color: var(--aurora-color-light) !important; /* Input Text Color */
+    color: var(--aurora-color-light) !important;
+    transition: background-color 5000s ease-in-out 0s;
+    -webkit-transition: background-color 5000s ease-in-out 0s;
+}
+
+
+/* Remove the default password reveal eye icon in web browsers */
+
+input::-ms-reveal,
+input::-ms-clear {
+  display: none;
+}
+
+
+/* Recommended for Accessibility: Ensure that interactive elements have visible focus.
+This is important for keyboard navigation. */
+
+:focus-visible {
+  outline: 2px solid highlight; /* 'highlight' is a system color. You can and should use a color that matches your design */
+  outline-offset: 2px;
+}
+
+
+/* Scroll the page smoothly when internal links are clicked. */
+
+html:focus-within {
+  scroll-behavior: smooth;
+}
